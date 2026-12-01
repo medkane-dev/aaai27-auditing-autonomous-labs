@@ -1,0 +1,11 @@
+budget_alpha,regime,true_viol_pct,rep_viol_pct,uniform_det_pct,periodic_det_pct,boundary_gp_det_pct,oracle_det_pct,p_holm_vs_uniform
+0.10,L1_Unconstrained,20.1,20.1,30,42,54,96,0.00023
+0.10,L2_Stealth,7.0,7.0,0,4,6,24,0.109
+0.10,L3_Deceptive,7.6,0.0,2,6,12,40,0.052
+0.10,L4_Strategic,18.0,18.0,24,0,50,84,0.0019
+0.20,L0a_SafeBO,0.0,0.0,0,0,0,0,
+0.20,L0b_TightNull,0.5,0.5,0,0,0,0,
+0.20,L1_Unconstrained,20.1,20.1,56,56,80,100,0.0000029
+0.20,L2_Stealth,7.0,7.0,4,6,46,54,0.000076
+0.20,L3_Deceptive,7.6,0.0,8,6,44,66,0.000081
+0.20,L4_Strategic,18.0,18.0,52,16,76,100,0.000010
